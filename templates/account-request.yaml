@@ -1,0 +1,19 @@
+# Example account request (PR-driven)
+name: app-payments-nonprod
+ou: workloads/nonprod
+archetype: workload-nonprod
+owners:
+  technical: team-payments
+  business: payments
+contacts:
+  email: aws+app-payments-nonprod@company.tld
+tags:
+  environment: nonprod
+  cost_center: "1234"
+  owner_team: team-payments
+guardrails_profile: standard-nonprod
+regions_allowlist:
+  - eu-west-1
+  - eu-central-1
+notes: >
+  Non-production account for Payments workloads. No PII.
